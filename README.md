@@ -23,12 +23,14 @@ For another table, change the name of the file at the end of the address.
 | [viewers.csv](https://ardjmand.github.io/predictive-analytics/#viewers) | The viewers of Pondside. One row is one viewer on May 31, 2026. | 5,000 | 12 | Module 1 |
 | [viewers_raw.csv](https://ardjmand.github.io/predictive-analytics/#raw) | The viewers of Pondside, before the cleaning. It has duplicate rows, missing values and wrong values. | 5,120 | 12 | Module 1 |
 | [gift_orders.csv](https://ardjmand.github.io/predictive-analytics/#shop) | The orders of a gift shop. One row is one order, or one return, between December 1, 2010 and December 9, 2011. | 23,795 | 10 | Module 1 |
+| [coffee_tasting.csv](https://ardjmand.github.io/predictive-analytics/#coffee) | The coffee tasting. One row is one person who took part in the tasting. | 4,044 | 7 | Module 1 |
 | [orders.csv](https://ardjmand.github.io/predictive-analytics/#orders) | The orders of Porchlight. One row is one order between September 1 and November 30, 2026. | 4,000 | 10 | Module 2 |
 | [songs.csv](https://ardjmand.github.io/predictive-analytics/#songs) | The songs of Kettledrum. One row is one song. | 3,000 | 13 | Module 3 |
 
 - **viewers.csv:** Pondside is an invented company. We made the numbers for this course.
 - **viewers_raw.csv:** Pondside is an invented company. We made the numbers for this course, and we added the mistakes on purpose.
 - **gift_orders.csv:** The orders are real. They come from the <a href="https://doi.org/10.24432/C5BW33">Online Retail dataset</a> by Daqing Chen, with the license <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We put all products of an order into one row.
+- **coffee_tasting.csv:** The answers are real. They come from the Great American Coffee Taste Test by James Hoffmann and the company Cometeer. TidyTuesday publishes the <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-05-14">full table</a> with the license <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. We use 7 of its 57 columns, and we put its twelve kinds of drinks into four kinds. We also added some mistakes on purpose, so that you can repair them.
 - **orders.csv:** Porchlight is an invented company. We made the numbers for this course.
 - **songs.csv:** Kettledrum and its songs are invented. We made the numbers for this course.
 
