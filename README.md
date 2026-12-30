@@ -27,6 +27,7 @@ For another table, change the name of the file at the end of the address.
 | [orders.csv](https://ardjmand.github.io/predictive-analytics/#orders) | The orders of Porchlight. One row is one order between September 1 and November 30, 2026. | 4,000 | 10 | Module 2 |
 | [insurance_costs.csv](https://ardjmand.github.io/predictive-analytics/#customers) | The customers of a health insurer. One row is one customer in one year. | 1,338 | 7 | Module 2 |
 | [songs.csv](https://ardjmand.github.io/predictive-analytics/#songs) | The songs of Kettledrum. One row is one song. | 3,000 | 13 | Module 3 |
+| [park.csv](https://ardjmand.github.io/predictive-analytics/#park) | The map of Cartwheel Park. One row is one tile of its map. | 32 | 9 | Module 4 |
 
 - **viewers.csv:** Pondside is an invented company. We made the numbers for this course.
 - **viewers_raw.csv:** Pondside is an invented company. We made the numbers for this course, and we added the mistakes on purpose.
@@ -35,6 +36,7 @@ For another table, change the name of the file at the end of the address.
 - **orders.csv:** Porchlight is an invented company. We made the numbers for this course.
 - **insurance_costs.csv:** These are not real people. The numbers were made with a computer for the textbook "Machine Learning with R" by Brett Lantz. We took the table from <a href="https://github.com/stedy/Machine-Learning-with-R-datasets">this collection</a>, which says that the data is in the public domain. There, the column costs has the name charges.
 - **songs.csv:** Kettledrum and its songs are invented. We made the numbers for this course.
+- **park.csv:** Cartwheel Park and its robot are invented. We made this table for this course.
 
 ## What happens when you run the line?
 
