@@ -59,6 +59,8 @@ For another table, change the name of the file at the end of the address.
 | [park.csv](https://ardjmand.github.io/predictive-analytics/#park) | The map of Cartwheel Park. One row is one tile of its map. | 32 | 9 | The videos |
 | [messages.csv](https://ardjmand.github.io/predictive-analytics/#messages) | The messages of Cartwheel Park. One row is one message with the team that has to reply. | 120 | 3 | The videos |
 | [clothing_reviews.csv](https://ardjmand.github.io/predictive-analytics/#clothing_reviews) | Reviews of an online clothing shop. One row is one review, and it says if the customer recommends the product. | 136 | 4 | Homework 4.2 |
+| [warehouse.csv](https://ardjmand.github.io/predictive-analytics/#warehouse) | The warehouse of the robot courier. One row is one tile of the warehouse. | 13 | 8 | In class, Practice 4.1 |
+| [repairs.csv](https://ardjmand.github.io/predictive-analytics/#repairs) | Messages to an apartment company. One row is one message, and it says if the repair is urgent. | 86 | 3 | In class, Practices 4.2a and 4.2b |
 
 ## Where the data comes from
 
@@ -84,6 +86,8 @@ For another table, change the name of the file at the end of the address.
 - **park.csv:** Cartwheel Park and its robot are invented. We made this table for this course.
 - **messages.csv:** The park and its messages are invented. We wrote them for this course.
 - **clothing_reviews.csv:** The reviews are real. They are 136 of the 23,486 reviews in “Women's E-Commerce Clothing Reviews” by Nick Brooks (<a href="https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews">Kaggle</a>, license CC0). The table has no names, and “retailer” stands for the name of the shop.
+- **warehouse.csv:** The warehouse and the points are invented. We made this table for this course.
+- **repairs.csv:** The company, its tenants and the messages are invented. We wrote them for this course.
 
 ## What happens when you run the line?
 

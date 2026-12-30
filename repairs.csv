@@ -1,0 +1,87 @@
+message,urgent,part
+Sorry to bother you. There is a light smell of gas in the kitchen.,yes,validation
+URGENT!!! The closet door squeaks!!!,no,validation
+The kitchen faucet drips a little.,no,validation
+Water is running down the wall next to the fuse box.,yes,validation
+One of the four burners on the stove does not work.,no,validation
+"This is an emergency! The neighbors have a new doorbell, and we do not.",no,validation
+"No hurry, but there is a wet spot on the ceiling, and it is larger than this morning.",yes,validation
+Can you paint the bedroom wall before summer?,no,validation
+"The heating has been off since last night, and it is freezing outside.",yes,validation
+The light in my closet is out.,no,validation
+Please come at once. The color of the new carpet is wrong.,no,validation
+My front door does not lock anymore.,yes,validation
+The dishwasher leaves spots on the glasses.,no,validation
+I need a second key for the mailbox.,no,validation
+The outlet behind the TV makes a noise and smells burned.,yes,validation
+HELP! My package is not in the mailbox!,no,validation
+The window blinds are stuck halfway.,no,validation
+We have had no water since 6 AM.,yes,validation
+The shower head is old. Could we get a new one?,no,validation
+Our washing machine is very loud.,no,validation
+"The railing on our balcony is loose, and my daughter plays there.",yes,validation
+"The light in the fridge does not work, but the fridge is cold.",no,validation
+When do you clean the pool?,no,validation
+"The elevator stopped, and Mr. Brown is still in it.",yes,validation
+There is a small crack in a bathroom tile.,no,validation
+I am very angry. My neighbor plays the piano every evening.,no,validation
+"The pipe under the sink broke, and I empty the bucket every ten minutes.",yes,validation
+The intercom has a bad sound.,no,validation
+A handle came off the kitchen drawer.,no,validation
+The garden gate needs new paint.,no,validation
+"I do not want to complain, but I get a small electric shock when I touch the washing machine.",yes,test
+EMERGENCY! The TV has only 40 channels!,no,test
+The bathroom mirror has a scratch.,no,test
+"The toilet overflows, and the water runs into the hallway.",yes,test
+The oven takes a long time to get hot.,no,test
+Could you cut the bushes in front of my window?,no,test
+"The smoke detector beeps, and the room smells like smoke.",yes,test
+This cannot wait! I want a different color for my balcony chair.,no,test
+The doorbell plays the wrong song.,no,test
+A window on the fifth floor came out of its frame.,yes,test
+A light bulb in the laundry room is out. The other five work.,no,test
+"The heater in the baby's room is off, and the room is ice cold.",yes,test
+The bedroom door sticks a little when it rains.,no,test
+I would like a larger mailbox.,no,test
+Somebody broke the lock of the main entrance last night.,yes,test
+Call me NOW! The gym opens at 7 and not at 6.,no,test
+The water in the bathtub runs out slowly.,no,test
+Water drips out of the lamp in the bathroom.,yes,test
+The remote control of the garage needs a new battery.,no,test
+The paint on the window frame comes off.,no,test
+"The stairs to the basement are broken, and my father fell there today.",yes,test
+My neighbor's dog barks in the afternoon.,no,test
+Please hurry! I want to reserve the barbecue area for Saturday.,no,test
+When you have time: there are sparks when I use the light switch.,yes,test
+How do I set the clock on the oven?,no,test
+The wallpaper in the hall is very old.,no,test
+"The boiler makes loud bangs, and hot water comes out at the bottom.",yes,test
+One shelf in the fridge is broken.,no,test
+The air conditioner makes a soft noise at night.,no,test
+There is no water in the whole building.,yes,test
+May I put a satellite dish on the roof?,no,test
+The kitchen lamp is not bright enough for me.,no,test
+A large branch hangs over the playground and moves in the wind.,yes,test
+A button of the microwave is stuck.,no,test
+The parking lines are hard to see.,no,test
+"My key broke in the lock, and my little son is alone in the apartment.",yes,test
+I lost the manual of the washing machine.,no,test
+There are ants on the balcony.,no,test
+The curtain rod in the living room is a little bent.,no,test
+My rent payment did not go through. What should I do?,no,test
+The new windows are great. My apartment is quiet now.,no,maple house
+"The elevator was out again on Monday, and I live on the sixth floor.",no,maple house
+Thank you for the quick repair of my sink.,no,maple house
+The hallway is always clean.,no,maple house
+"The elevator is slow, and last week it did not work for two hours.",no,maple house
+The new windows are hard to open.,no,maple house
+The man who repaired my door was friendly and fast.,no,maple house
+The laundry room is too small for 40 apartments.,no,maple house
+The elevator stopped between two floors. I was in it for 20 minutes.,no,maple house
+"I like the garden, but nobody cuts the grass.",no,maple house
+I waited nine days for the repair of my stove.,no,maple house
+"The elevator has a new light, and it looks nice.",no,maple house
+The rent is fair for this area.,no,maple house
+Somebody parks in my parking space every weekend.,no,maple house
+"My living room is warm, but the bathroom is always cold.",no,maple house
+The new playground is great for my children.,no,maple house
