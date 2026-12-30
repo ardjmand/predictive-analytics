@@ -57,6 +57,7 @@ For another table, change the name of the file at the end of the address.
 | File | What one row is | Rows | Columns | Used in |
 |---|---|---|---|---|
 | [park.csv](https://ardjmand.github.io/predictive-analytics/#park) | The map of Cartwheel Park. One row is one tile of its map. | 32 | 9 | The videos |
+| [messages.csv](https://ardjmand.github.io/predictive-analytics/#messages) | The messages of Cartwheel Park. One row is one message with the team that has to reply. | 120 | 3 | The videos |
 
 ## Where the data comes from
 
@@ -80,6 +81,7 @@ For another table, change the name of the file at the end of the address.
 - **pet_shop.csv:** The shop and its products are invented. We made the numbers for this course.
 - **water_leaks.csv:** The city and its leaks are invented. We made the numbers for this course.
 - **park.csv:** Cartwheel Park and its robot are invented. We made this table for this course.
+- **messages.csv:** The park and its messages are invented. We wrote them for this course.
 
 ## What happens when you run the line?
 
