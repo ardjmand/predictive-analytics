@@ -1,0 +1,13 @@
+sale,article,price,pieces,member
+1,scarf,20,2,Yes
+2,shirt,80,1,No
+3,mug,12,1,No
+4,cap,25,1,Yes
+5,scarf,20,3,Yes
+6,shirt,80,2,Yes
+7,mug,12,4,No
+8,cap,25,2,No
+9,scarf,20,1,No
+10,shirt,80,1,Yes
+11,mug,12,3,No
+12,cap,25,1,Yes

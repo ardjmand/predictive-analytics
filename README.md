@@ -18,21 +18,48 @@ For another table, change the name of the file at the end of the address.
 
 ## The tables
 
+### Module 1: Foundations
+
 | File | What one row is | Rows | Columns | Used in |
 |---|---|---|---|---|
-| [viewers.csv](https://ardjmand.github.io/predictive-analytics/#viewers) | The viewers of Pondside. One row is one viewer on May 31, 2026. | 5,000 | 12 | Module 1 |
-| [viewers_raw.csv](https://ardjmand.github.io/predictive-analytics/#raw) | The viewers of Pondside, before the cleaning. It has duplicate rows, missing values and wrong values. | 5,120 | 12 | Module 1 |
-| [gift_orders.csv](https://ardjmand.github.io/predictive-analytics/#shop) | The orders of a gift shop. One row is one order, or one return, between December 1, 2010 and December 9, 2011. | 23,795 | 10 | Module 1 |
-| [coffee_tasting.csv](https://ardjmand.github.io/predictive-analytics/#coffee) | The coffee tasting. One row is one person who took part in the tasting. | 4,044 | 7 | Module 1 |
-| [orders.csv](https://ardjmand.github.io/predictive-analytics/#orders) | The orders of Porchlight. One row is one order between September 1 and November 30, 2026. | 4,000 | 10 | Module 2 |
-| [insurance_costs.csv](https://ardjmand.github.io/predictive-analytics/#customers) | The customers of a health insurer. One row is one customer in one year. | 1,338 | 7 | Module 2 |
-| [songs.csv](https://ardjmand.github.io/predictive-analytics/#songs) | The songs of Kettledrum. One row is one song. | 3,000 | 13 | Module 3 |
-| [park.csv](https://ardjmand.github.io/predictive-analytics/#park) | The map of Cartwheel Park. One row is one tile of its map. | 32 | 9 | Module 4 |
+| [viewers.csv](https://ardjmand.github.io/predictive-analytics/#viewers) | The viewers of Pondside. One row is one viewer on May 31, 2026. | 5,000 | 12 | The videos and the preparations |
+| [viewers_raw.csv](https://ardjmand.github.io/predictive-analytics/#raw) | The viewers of Pondside, before the cleaning. It has duplicate rows, missing values and wrong values. | 5,120 | 12 | The video “Clean the table” and Prep 1.3 |
+| [gift_orders.csv](https://ardjmand.github.io/predictive-analytics/#shop) | The orders of a gift shop. One row is one order, or one return, between December 1, 2010 and December 9, 2011. | 23,795 | 10 | Homework 1.2 |
+| [coffee_tasting.csv](https://ardjmand.github.io/predictive-analytics/#coffee) | The coffee tasting. One row is one person who took part in the tasting. | 4,044 | 7 | Homework 1.3 |
+| [stadium_shop.csv](https://ardjmand.github.io/predictive-analytics/#sales) | The shop of the Lakeside Otters. One row is one sale of one evening. | 12 | 5 | In class, Practice 1.2b |
+| [apartments.csv](https://ardjmand.github.io/predictive-analytics/#homes) | Apartments near a campus. One row is one apartment. | 80 | 4 | In class, Practice 1.2c |
+| [staff_raw.csv](https://ardjmand.github.io/predictive-analytics/#staff) | Two staff lists in one table. One row is one person on one of the lists. | 14 | 5 | In class, Practice 1.3a |
+| [loans.csv](https://ardjmand.github.io/predictive-analytics/#loans) | The loans of a small bank. One row is one loan. | 12 | 6 | In class, Practice 1.3b |
+
+### Module 2: Supervised learning
+
+| File | What one row is | Rows | Columns | Used in |
+|---|---|---|---|---|
+| [orders.csv](https://ardjmand.github.io/predictive-analytics/#orders) | The orders of Porchlight. One row is one order between September 1 and November 30, 2026. | 4,000 | 10 | The videos and the preparations |
+| [insurance_costs.csv](https://ardjmand.github.io/predictive-analytics/#customers) | The customers of a health insurer. One row is one customer in one year. | 1,338 | 7 | Homework 2.1 |
+
+### Module 3: Unsupervised learning
+
+| File | What one row is | Rows | Columns | Used in |
+|---|---|---|---|---|
+| [songs.csv](https://ardjmand.github.io/predictive-analytics/#songs) | The songs of Kettledrum. One row is one song. | 3,000 | 13 | The videos and the preparations |
+
+### Module 4: Reinforcement and generative AI
+
+| File | What one row is | Rows | Columns | Used in |
+|---|---|---|---|---|
+| [park.csv](https://ardjmand.github.io/predictive-analytics/#park) | The map of Cartwheel Park. One row is one tile of its map. | 32 | 9 | The videos |
+
+## Where the data comes from
 
 - **viewers.csv:** Pondside is an invented company. We made the numbers for this course.
 - **viewers_raw.csv:** Pondside is an invented company. We made the numbers for this course, and we added the mistakes on purpose.
 - **gift_orders.csv:** The orders are real. They come from the <a href="https://doi.org/10.24432/C5BW33">Online Retail dataset</a> by Daqing Chen, with the license <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We put all products of an order into one row.
 - **coffee_tasting.csv:** The answers are real. They come from the Great American Coffee Taste Test by James Hoffmann and the company Cometeer. TidyTuesday publishes the <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-05-14">full table</a> with the license <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. We use 7 of its 57 columns, and we put its twelve kinds of drinks into four kinds. We also added some mistakes on purpose, so that you can repair them.
+- **stadium_shop.csv:** The team and its shop are invented. We made the numbers for this course.
+- **apartments.csv:** The apartments are invented. We made the numbers for this course.
+- **staff_raw.csv:** The companies and the people are invented. We added the mistakes on purpose.
+- **loans.csv:** The bank and its customers are invented. We made the numbers for this course.
 - **orders.csv:** Porchlight is an invented company. We made the numbers for this course.
 - **insurance_costs.csv:** These are not real people. The numbers were made with a computer for the textbook "Machine Learning with R" by Brett Lantz. We took the table from <a href="https://github.com/stedy/Machine-Learning-with-R-datasets">this collection</a>, which says that the data is in the public domain. There, the column costs has the name charges.
 - **songs.csv:** Kettledrum and its songs are invented. We made the numbers for this course.
