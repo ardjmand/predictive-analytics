@@ -43,6 +43,7 @@ For another table, change the name of the file at the end of the address.
 | File | What one row is | Rows | Columns | Used in |
 |---|---|---|---|---|
 | [songs.csv](https://ardjmand.github.io/predictive-analytics/#songs) | The songs of Kettledrum. One row is one song. | 3,000 | 13 | The videos and the preparations |
+| [company_ratios.csv](https://ardjmand.github.io/predictive-analytics/#companies) | Financial ratios and bankruptcies. One row is one company in the years 1999 to 2009. | 6,819 | 96 | Homework 3.1 |
 
 ### Module 4: Reinforcement and generative AI
 
@@ -63,6 +64,7 @@ For another table, change the name of the file at the end of the address.
 - **orders.csv:** Porchlight is an invented company. We made the numbers for this course.
 - **insurance_costs.csv:** These are not real people. The numbers were made with a computer for the textbook "Machine Learning with R" by Brett Lantz. We took the table from <a href="https://github.com/stedy/Machine-Learning-with-R-datasets">this collection</a>, which says that the data is in the public domain. There, the column costs has the name charges.
 - **songs.csv:** Kettledrum and its songs are invented. We made the numbers for this course.
+- **company_ratios.csv:** The data is real. The numbers come from the Taiwan Economic Journal, and the UCI Machine Learning Repository publishes them as <a href="https://doi.org/10.24432/C5004D">Taiwanese Bankruptcy Prediction</a> with the license <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We changed two things: the columns have shorter names, and the numbers are rounded to six decimals. The descriptions of the columns are our own words for the names in the source.
 - **park.csv:** Cartwheel Park and its robot are invented. We made this table for this course.
 
 ## What happens when you run the line?
