@@ -46,6 +46,10 @@ For another table, change the name of the file at the end of the address.
 | [songs.csv](https://ardjmand.github.io/predictive-analytics/#songs) | The songs of Kettledrum. One row is one song. | 3,000 | 13 | The videos and the preparations |
 | [company_ratios.csv](https://ardjmand.github.io/predictive-analytics/#companies) | Financial ratios and bankruptcies. One row is one company in the years 1999 to 2009. | 6,819 | 96 | Homework 3.1 |
 | [taxi_pickups.csv](https://ardjmand.github.io/predictive-analytics/#pickups) | Taxi pickups in New York. The table says where each pickup was, in miles from Times Square. | 10,000 | 6 | Homework 3.2 |
+| [laptops.csv](https://ardjmand.github.io/predictive-analytics/#laptops) | Fourteen laptops. One row is one laptop. | 14 | 8 | In class, Practice 3.1a |
+| [ice_cream.csv](https://ardjmand.github.io/predictive-analytics/#answers) | Two surveys about ice cream. One row is one person. | 12 | 13 | In class, Practice 3.1b |
+| [pet_shop.csv](https://ardjmand.github.io/predictive-analytics/#products) | The warehouse of a pet shop. One row is one product. | 14 | 3 | In class, Practice 3.2a |
+| [water_leaks.csv](https://ardjmand.github.io/predictive-analytics/#leaks) | Water leaks in an old town. One row is one leak. | 78 | 3 | In class, Practice 3.2b |
 
 ### Module 4: Reinforcement and generative AI
 
@@ -69,6 +73,10 @@ For another table, change the name of the file at the end of the address.
 - **songs.csv:** Kettledrum and its songs are invented. We made the numbers for this course.
 - **company_ratios.csv:** The data is real. The numbers come from the Taiwan Economic Journal, and the UCI Machine Learning Repository publishes them as <a href="https://doi.org/10.24432/C5004D">Taiwanese Bankruptcy Prediction</a> with the license <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We changed two things: the columns have shorter names, and the numbers are rounded to six decimals. The descriptions of the columns are our own words for the names in the source.
 - **taxi_pickups.csv:** The pickups are real. The <a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page">Taxi and Limousine Commission</a> of New York City publishes the data of all taxi trips. We took a sample from the examples of <a href="https://github.com/keplergl/kepler.gl-data">kepler.gl</a>, with the license <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. We changed four things: we chose 10,000 pickups, we left out some columns, the columns have new names, and we calculated the miles from the position of each pickup.
+- **laptops.csv:** The laptops are invented. We made the numbers for this course.
+- **ice_cream.csv:** The company and all answers are invented. We made the numbers for this course.
+- **pet_shop.csv:** The shop and its products are invented. We made the numbers for this course.
+- **water_leaks.csv:** The city and its leaks are invented. We made the numbers for this course.
 - **park.csv:** Cartwheel Park and its robot are invented. We made this table for this course.
 
 ## What happens when you run the line?
