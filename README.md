@@ -39,6 +39,8 @@ For another table, change the name of the file at the end of the address.
 | [insurance_costs.csv](https://ardjmand.github.io/predictive-analytics/#customers) | The customers of a health insurer. One row is one customer in one year. | 1,338 | 7 | Homework 2.1 |
 | [staff_turnover.csv](https://ardjmand.github.io/predictive-analytics/#employees) | The employees of a firm. One row is one employee. | 1,470 | 12 | Homework 2.2 |
 | [bikes_by_hour.csv](https://ardjmand.github.io/predictive-analytics/#bikes) | The bike rentals of every hour. One row is one hour, with its weather. | 17,379 | 12 | Homework 2.3 |
+| [car_rentals.csv](https://ardjmand.github.io/predictive-analytics/#car_rentals) | The rentals of Harbor Cars. One row is one rental. | 2,454 | 10 | The review for Exam 1 |
+| [car_rentals_clean.csv](https://ardjmand.github.io/predictive-analytics/#car_rentals_clean) | The clean rentals of Harbor Cars. One row is one rental with a price. | 2,400 | 10 | The review for Exam 1 |
 
 ### Module 3: Unsupervised learning
 
@@ -61,6 +63,7 @@ For another table, change the name of the file at the end of the address.
 | [clothing_reviews.csv](https://ardjmand.github.io/predictive-analytics/#clothing_reviews) | Reviews of an online clothing shop. One row is one review, and it says if the customer recommends the product. | 136 | 4 | Homework 4.2 |
 | [warehouse.csv](https://ardjmand.github.io/predictive-analytics/#warehouse) | The warehouse of the robot courier. One row is one tile of the warehouse. | 13 | 8 | In class, Practice 4.1 |
 | [repairs.csv](https://ardjmand.github.io/predictive-analytics/#repairs) | Messages to an apartment company. One row is one message, and it says if the repair is urgent. | 86 | 3 | In class, Practices 4.2a and 4.2b |
+| [garden_customers.csv](https://ardjmand.github.io/predictive-analytics/#garden_customers) | The customers of a garden center. One row is one customer. | 400 | 7 | The review for Exam 2 |
 
 ### Module 5: Final project
 
@@ -83,6 +86,8 @@ For another table, change the name of the file at the end of the address.
 - **insurance_costs.csv:** These are not real people. The numbers were made with a computer for the textbook "Machine Learning with R" by Brett Lantz. We took the table from <a href="https://github.com/stedy/Machine-Learning-with-R-datasets">this collection</a>, which says that the data is in the public domain. There, the column costs has the name charges.
 - **staff_turnover.csv:** These are not real people. Data scientists at IBM invented the numbers for practice. We took the table from the dataset <a href="https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset">IBM HR Analytics Employee Attrition &amp; Performance</a>. We kept 12 of its 35 columns, and we gave them simpler names. The license of the table is the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>, and our table has the same license.
 - **bikes_by_hour.csv:** The rentals are real. They come from the <a href="https://doi.org/10.24432/C5W894">Bike Sharing dataset</a> by Hadi Fanaee-T, with the license <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We kept only the columns that we need, gave them simpler names, and wrote the weather in American units.
+- **car_rentals.csv:** Harbor Cars is an invented company. We made the numbers for this course.
+- **car_rentals_clean.csv:** Harbor Cars is an invented company. We made the numbers for this course.
 - **songs.csv:** Kettledrum and its songs are invented. We made the numbers for this course.
 - **company_ratios.csv:** The data is real. The numbers come from the Taiwan Economic Journal, and the UCI Machine Learning Repository publishes them as <a href="https://doi.org/10.24432/C5004D">Taiwanese Bankruptcy Prediction</a> with the license <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We changed two things: the columns have shorter names, and the numbers are rounded to six decimals. The descriptions of the columns are our own words for the names in the source.
 - **taxi_pickups.csv:** The pickups are real. The <a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page">Taxi and Limousine Commission</a> of New York City publishes the data of all taxi trips. We took a sample from the examples of <a href="https://github.com/keplergl/kepler.gl-data">kepler.gl</a>, with the license <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. We changed four things: we chose 10,000 pickups, we left out some columns, the columns have new names, and we calculated the miles from the position of each pickup.
@@ -95,6 +100,7 @@ For another table, change the name of the file at the end of the address.
 - **clothing_reviews.csv:** The reviews are real. They are 136 of the 23,486 reviews in “Women's E-Commerce Clothing Reviews” by Nick Brooks (<a href="https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews">Kaggle</a>, license CC0). The table has no names, and “retailer” stands for the name of the shop.
 - **warehouse.csv:** The warehouse and the points are invented. We made this table for this course.
 - **repairs.csv:** The company, its tenants and the messages are invented. We wrote them for this course.
+- **garden_customers.csv:** The garden center and its customers are invented. We made the numbers for this course.
 - **pools.csv:** The company and its pools are invented. We made the numbers for this course.
 - **pool_visits.csv:** The company and its visits are invented. We made the numbers for this course.
 
