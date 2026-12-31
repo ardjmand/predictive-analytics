@@ -62,6 +62,13 @@ For another table, change the name of the file at the end of the address.
 | [warehouse.csv](https://ardjmand.github.io/predictive-analytics/#warehouse) | The warehouse of the robot courier. One row is one tile of the warehouse. | 13 | 8 | In class, Practice 4.1 |
 | [repairs.csv](https://ardjmand.github.io/predictive-analytics/#repairs) | Messages to an apartment company. One row is one message, and it says if the repair is urgent. | 86 | 3 | In class, Practices 4.2a and 4.2b |
 
+### Module 5: Final project
+
+| File | What one row is | Rows | Columns | Used in |
+|---|---|---|---|---|
+| [pools.csv](https://ardjmand.github.io/predictive-analytics/#pools) | The pools of Backstroke Pool Care. One row is one pool. | 400 | 6 | The final project |
+| [pool_visits.csv](https://ardjmand.github.io/predictive-analytics/#pool_visits) | The visits of last summer. One row is one visit in the 18 weeks of last summer. | 7,260 | 8 | The final project |
+
 ## Where the data comes from
 
 - **viewers.csv:** Pondside is an invented company. We made the numbers for this course.
@@ -88,6 +95,8 @@ For another table, change the name of the file at the end of the address.
 - **clothing_reviews.csv:** The reviews are real. They are 136 of the 23,486 reviews in “Women's E-Commerce Clothing Reviews” by Nick Brooks (<a href="https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews">Kaggle</a>, license CC0). The table has no names, and “retailer” stands for the name of the shop.
 - **warehouse.csv:** The warehouse and the points are invented. We made this table for this course.
 - **repairs.csv:** The company, its tenants and the messages are invented. We wrote them for this course.
+- **pools.csv:** The company and its pools are invented. We made the numbers for this course.
+- **pool_visits.csv:** The company and its visits are invented. We made the numbers for this course.
 
 ## What happens when you run the line?
 
