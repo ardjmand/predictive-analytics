@@ -56,8 +56,8 @@ For another table, change the name of the file at the end of the address.
 
 | File | What one row is | Rows | Columns | Used in |
 |---|---|---|---|---|
-| [park.csv](https://ardjmand.github.io/predictive-analytics/#park) | The map of Cartwheel Park. One row is one tile of its map. | 32 | 9 | The videos |
-| [messages.csv](https://ardjmand.github.io/predictive-analytics/#messages) | The messages of Cartwheel Park. One row is one message with the team that has to reply. | 120 | 3 | The videos |
+| [park.csv](https://ardjmand.github.io/predictive-analytics/#park) | The map of Cartwheel Park. One row is one tile of its map. | 32 | 9 | The videos and Prep 4.1 |
+| [messages.csv](https://ardjmand.github.io/predictive-analytics/#messages) | The messages of Cartwheel Park. One row is one message with the team that has to reply. | 120 | 3 | The videos and Prep 4.2 |
 | [clothing_reviews.csv](https://ardjmand.github.io/predictive-analytics/#clothing_reviews) | Reviews of an online clothing shop. One row is one review, and it says if the customer recommends the product. | 136 | 4 | Homework 4.2 |
 | [warehouse.csv](https://ardjmand.github.io/predictive-analytics/#warehouse) | The warehouse of the robot courier. One row is one tile of the warehouse. | 13 | 8 | In class, Practice 4.1 |
 | [repairs.csv](https://ardjmand.github.io/predictive-analytics/#repairs) | Messages to an apartment company. One row is one message, and it says if the repair is urgent. | 86 | 3 | In class, Practices 4.2a and 4.2b |
