@@ -22,7 +22,7 @@ For another table, change the name of the file at the end of the address.
 
 | File | What one row is | Rows | Columns | Used in |
 |---|---|---|---|---|
-| [viewers.csv](https://ardjmand.github.io/predictive-analytics/#viewers) | The viewers of Pondside. One row is one viewer on May 31, 2026. | 5,000 | 12 | The videos and the preparations |
+| [viewers.csv](https://ardjmand.github.io/predictive-analytics/#viewers) | The viewers of Pondside. One row is one viewer on May 31, 2026. | 5,000 | 12 | The videos and the preparations, and Homework 2.4 |
 | [viewers_raw.csv](https://ardjmand.github.io/predictive-analytics/#raw) | The viewers of Pondside, before the cleaning. It has duplicate rows, missing values and wrong values. | 5,120 | 12 | The video “Clean the table” and Prep 1.3 |
 | [gift_orders.csv](https://ardjmand.github.io/predictive-analytics/#shop) | The orders of a gift shop. One row is one order, or one return, between December 1, 2010 and December 9, 2011. | 23,795 | 10 | Homework 1.2 |
 | [coffee_tasting.csv](https://ardjmand.github.io/predictive-analytics/#coffee) | The coffee tasting. One row is one person who took part in the tasting. | 4,044 | 7 | Homework 1.3 |
